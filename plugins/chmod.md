@@ -1,0 +1,13 @@
+# [chmod](/heeplr/rpi-cookstrap/blob/master/bootstrap-plugins/chmod)
+chmod a file on the image
+
+## Variables
+| Name | Description | Default Value |
+|------|-------------|---------------|
+| RPI_CHMOD_PERM | permissions | 
+| RPI_CHMOD_PATH | path to chmod target | 
+| RPI_CHMOD_RECURSIVE | chmod (only files) recursively if true | false
+
+## Distfiles
+none
+

@@ -1,0 +1,13 @@
+# [chown](/heeplr/rpi-cookstrap/blob/master/bootstrap-plugins/chown)
+chown for pi user
+
+## Variables
+| Name | Description | Default Value |
+|------|-------------|---------------|
+| RPI_CHOWN_USER | user (if not pi) | 1000:1000
+| RPI_CHOWN_PATH | path to chown target | 
+| RPI_CHOWN_RECURSIVE | chown recursively if true | false
+
+## Distfiles
+none
+
