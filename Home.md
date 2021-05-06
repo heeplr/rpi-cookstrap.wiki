@@ -2,4 +2,4 @@
 
 A lightweight raspberry pi bakery shell script framework to customize, bootstrap & provision OS disk images with ease.
 
-# [Plugins] - plugin documentation
+# [Plugins](plugins) - plugin documentation
