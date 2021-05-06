@@ -15,7 +15,6 @@ List of plugins:
 * [raspiconfig](raspiconfig) - run raspi-config noninteractively
 * [remove](remove) - remove sed pattern from file where it matches
 * [replace](replace) - replace string in file (sed pattern)
-* [ritto](ritto) - replace string in file (sed pattern)
 * [rsyslogd](rsyslogd) - configure remote logging
 * [run](run) - run commands on image after boot/login
 * [ssh](ssh) - configure ssh
