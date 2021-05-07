@@ -51,9 +51,9 @@ all the files you want to copy/append to your raspi.
 <div style="font-size:larger;">&#160;</div>
 
 
-# [Plugins](../../wiki/plugins)
+# [Plugins](../wiki/plugins)
 
-Run ```./bootstrap.sh -p``` for a list of plugins or check the [wiki](../../wiki/plugins).
+Run ```./bootstrap.sh -p``` for a list of plugins or check the [wiki](../wiki/plugins).
 
 Plugins reside in **RPI_PLUGINDIR** (and optionally in **RPI_USER_PLUGINDIR**).
 They all provide a set of functions prefixed by rpi_ and their name (bold ones are mandatory):
@@ -96,6 +96,6 @@ e.g. the file "./bootstrap_dist/etc/wpa_supplicant/wpa_supplicant.conf"
 would be detected by the wifi plugin and end up in "/etc/wpa_supplicant/"
 on the image.
 
-For an overview of all plugins, run ```./bootstrap.sh -p``` or visit the [wiki](../../wiki/plugins).
+For an overview of all plugins, run ```./bootstrap.sh -p``` or visit the [wiki](../wiki/plugins).
 
 <div style="font-size:larger;">&#160;</div>
