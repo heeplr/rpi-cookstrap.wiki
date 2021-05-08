@@ -4,8 +4,8 @@
 ## Config vars
 | Name | Description | Default Value |
 |------|-------------|---------------|
-| RPI_DOWNLOAD_RASPBIAN_FLAVOR | flavor of raspbian to use: lite or full | lite
-| RPI_DOWNLOAD_RASPBIAN_URL | alternative download URL or local path to downloaded zip | https://downloads.raspberrypi.org/raspbian_lite_latest
+| RPI_RASPBIAN_FLAVOR | flavor of raspbian to use: lite or full | lite
+| RPI_RASPBIAN_URL | alternative download URL or local path to downloaded zip | https://downloads.raspberrypi.org/raspbian_lite_latest
 
 
 
@@ -18,7 +18,14 @@ none
 ```RPI_BOOTSTRAP_PLUGINS+=("raspbian")``` to append the plugin or ```RPI_BOOTSTRAP_PLUGINS=( ...  "raspbian" ... )``` to place at some position in the current list.
 
 
-No examples, yet.
+### Example 1
+download raspbian full
+
+```
+RPI_RASPBIAN_FLAVOR="full"
+```
+
+
 
 
 
