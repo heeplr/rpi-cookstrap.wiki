@@ -9,3 +9,7 @@ run systemctl commands once
 ## Distfiles
 none
 
+## Examples
+```RPI_BOOTSTRAP_PLUGINS+=("systemctl")``` to append the plugin or ```RPI_BOOTSTRAP_PLUGINS=( ...  "systemctl" ... )``` to place at some position in the current list.
+
+

@@ -13,7 +13,7 @@ List of plugins:
 * [powersave](powersave) - configure image for optimized power usage
 * [raspbian](raspbian) - download raspbian image
 * [raspiconfig](raspiconfig) - run raspi-config noninteractively
-* [remove](remove) - remove sed pattern from file where it matches
+* [remove](remove) - remove sed pattern "/.../d" from file where it matches
 * [replace](replace) - replace string in file (sed pattern)
 * [rsyslogd](rsyslogd) - configure remote logging
 * [run](run) - run commands on image after boot/login

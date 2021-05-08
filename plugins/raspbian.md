@@ -10,3 +10,7 @@ download raspbian image
 ## Distfiles
 none
 
+## Examples
+```RPI_BOOTSTRAP_PLUGINS+=("raspbian")``` to append the plugin or ```RPI_BOOTSTRAP_PLUGINS=( ...  "raspbian" ... )``` to place at some position in the current list.
+
+

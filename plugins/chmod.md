@@ -11,3 +11,7 @@ chmod a file on the image
 ## Distfiles
 none
 
+## Examples
+```RPI_BOOTSTRAP_PLUGINS+=("chmod")``` to append the plugin or ```RPI_BOOTSTRAP_PLUGINS=( ...  "chmod" ... )``` to place at some position in the current list.
+
+

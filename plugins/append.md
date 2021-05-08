@@ -12,3 +12,7 @@ append string, file, stdin to file & avoid doubles
 ## Distfiles
 none
 
+## Examples
+```RPI_BOOTSTRAP_PLUGINS+=("append")``` to append the plugin or ```RPI_BOOTSTRAP_PLUGINS=( ...  "append" ... )``` to place at some position in the current list.
+
+

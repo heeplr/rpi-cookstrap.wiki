@@ -12,3 +12,7 @@ configure wifi
 ## Distfiles
 * /etc/wpa_supplicant/wpa_supplicant.conf
 
+## Examples
+```RPI_BOOTSTRAP_PLUGINS+=("wifi")``` to append the plugin or ```RPI_BOOTSTRAP_PLUGINS=( ...  "wifi" ... )``` to place at some position in the current list.
+
+

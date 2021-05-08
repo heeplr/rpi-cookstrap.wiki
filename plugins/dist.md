@@ -11,3 +11,7 @@ transfer files from dist directory to disk image
 ## Distfiles
 none
 
+## Examples
+```RPI_BOOTSTRAP_PLUGINS+=("dist")``` to append the plugin or ```RPI_BOOTSTRAP_PLUGINS=( ...  "dist" ... )``` to place at some position in the current list.
+
+

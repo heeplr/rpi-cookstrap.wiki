@@ -9,3 +9,7 @@ run raspi-config noninteractively
 ## Distfiles
 none
 
+## Examples
+```RPI_BOOTSTRAP_PLUGINS+=("raspiconfig")``` to append the plugin or ```RPI_BOOTSTRAP_PLUGINS=( ...  "raspiconfig" ... )``` to place at some position in the current list.
+
+

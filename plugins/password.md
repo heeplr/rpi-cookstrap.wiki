@@ -11,3 +11,7 @@ change password on image
 ## Distfiles
 none
 
+## Examples
+```RPI_BOOTSTRAP_PLUGINS+=("password")``` to append the plugin or ```RPI_BOOTSTRAP_PLUGINS=( ...  "password" ... )``` to place at some position in the current list.
+
+

@@ -10,3 +10,7 @@ run apt commands
 ## Distfiles
 none
 
+## Examples
+```RPI_BOOTSTRAP_PLUGINS+=("apt")``` to append the plugin or ```RPI_BOOTSTRAP_PLUGINS=( ...  "apt" ... )``` to place at some position in the current list.
+
+

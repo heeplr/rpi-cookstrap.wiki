@@ -10,3 +10,7 @@ modify /boot/config.txt
 ## Distfiles
 * /boot/config.txt
 
+## Examples
+```RPI_BOOTSTRAP_PLUGINS+=("config")``` to append the plugin or ```RPI_BOOTSTRAP_PLUGINS=( ...  "config" ... )``` to place at some position in the current list.
+
+

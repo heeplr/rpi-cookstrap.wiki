@@ -9,3 +9,7 @@ add pi user to group
 ## Distfiles
 none
 
+## Examples
+```RPI_BOOTSTRAP_PLUGINS+=("adduser")``` to append the plugin or ```RPI_BOOTSTRAP_PLUGINS=( ...  "adduser" ... )``` to place at some position in the current list.
+
+

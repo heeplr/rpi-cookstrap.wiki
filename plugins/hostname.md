@@ -10,3 +10,7 @@ configure hostname
 * /etc/hostname
 * /etc/hosts
 
+## Examples
+```RPI_BOOTSTRAP_PLUGINS+=("hostname")``` to append the plugin or ```RPI_BOOTSTRAP_PLUGINS=( ...  "hostname" ... )``` to place at some position in the current list.
+
+

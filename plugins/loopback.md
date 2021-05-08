@@ -12,3 +12,7 @@ setup loopback device & mount image
 ## Distfiles
 none
 
+## Examples
+```RPI_BOOTSTRAP_PLUGINS+=("loopback")``` to append the plugin or ```RPI_BOOTSTRAP_PLUGINS=( ...  "loopback" ... )``` to place at some position in the current list.
+
+

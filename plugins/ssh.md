@@ -16,3 +16,7 @@ configure ssh
 * /home/pi/.ssh/config
 * /home/pi/.ssh/known_hosts
 
+## Examples
+```RPI_BOOTSTRAP_PLUGINS+=("ssh")``` to append the plugin or ```RPI_BOOTSTRAP_PLUGINS=( ...  "ssh" ... )``` to place at some position in the current list.
+
+
