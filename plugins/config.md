@@ -1,4 +1,4 @@
-# [config](/heeplr/rpi-cookstrap/blob/master/bootstrap-plugins/config)
+[/bootstrap-plugins/config](/heeplr/rpi-cookstrap/blob/master/bootstrap-plugins/config)
 modify /boot/config.txt
 
 

@@ -1,4 +1,4 @@
-# [append](/heeplr/rpi-cookstrap/blob/master/bootstrap-plugins/append)
+[/bootstrap-plugins/append](/heeplr/rpi-cookstrap/blob/master/bootstrap-plugins/append)
 append string, file, stdin to file & avoid doubles
 
 

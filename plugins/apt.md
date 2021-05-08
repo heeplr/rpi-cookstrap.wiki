@@ -1,4 +1,4 @@
-# [apt](/heeplr/rpi-cookstrap/blob/master/bootstrap-plugins/apt)
+[/bootstrap-plugins/apt](/heeplr/rpi-cookstrap/blob/master/bootstrap-plugins/apt)
 run apt commands
 
 

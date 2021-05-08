@@ -1,4 +1,4 @@
-# [systemctl](/heeplr/rpi-cookstrap/blob/master/bootstrap-plugins/systemctl)
+[/bootstrap-plugins/systemctl](/heeplr/rpi-cookstrap/blob/master/bootstrap-plugins/systemctl)
 run systemctl commands once
 
 

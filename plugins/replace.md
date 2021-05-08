@@ -1,4 +1,4 @@
-# [replace](/heeplr/rpi-cookstrap/blob/master/bootstrap-plugins/replace)
+[/bootstrap-plugins/replace](/heeplr/rpi-cookstrap/blob/master/bootstrap-plugins/replace)
 replace string in file (sed pattern)
 
 

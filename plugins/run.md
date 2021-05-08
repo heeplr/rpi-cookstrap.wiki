@@ -1,4 +1,4 @@
-# [run](/heeplr/rpi-cookstrap/blob/master/bootstrap-plugins/run)
+[/bootstrap-plugins/run](/heeplr/rpi-cookstrap/blob/master/bootstrap-plugins/run)
 run commands on image after boot/login
 
 

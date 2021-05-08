@@ -1,4 +1,4 @@
-# [download](/heeplr/rpi-cookstrap/blob/master/bootstrap-plugins/download)
+[/bootstrap-plugins/download](/heeplr/rpi-cookstrap/blob/master/bootstrap-plugins/download)
 download url
 
 

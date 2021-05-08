@@ -1,4 +1,4 @@
-# [chown](/heeplr/rpi-cookstrap/blob/master/bootstrap-plugins/chown)
+[/bootstrap-plugins/chown](/heeplr/rpi-cookstrap/blob/master/bootstrap-plugins/chown)
 chown for pi user
 
 

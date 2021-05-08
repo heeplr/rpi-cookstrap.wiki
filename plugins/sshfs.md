@@ -1,4 +1,4 @@
-# [sshfs](/heeplr/rpi-cookstrap/blob/master/bootstrap-plugins/sshfs)
+[/bootstrap-plugins/sshfs](/heeplr/rpi-cookstrap/blob/master/bootstrap-plugins/sshfs)
 mount local filesystem on raspberry pi via ssh + fuse
 
 
