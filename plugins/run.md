@@ -1,7 +1,7 @@
 
 [/bootstrap-plugins/run](/heeplr/rpi-cookstrap/blob/master/bootstrap-plugins/run) - *run commands on image after boot/login*
 
-## Variables
+## Config vars
 | Name | Description | Default Value |
 |------|-------------|---------------|
 | RPI_RUN_ONCE | command to run once (on setup) | 

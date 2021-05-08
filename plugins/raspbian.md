@@ -1,7 +1,7 @@
 
 [/bootstrap-plugins/raspbian](/heeplr/rpi-cookstrap/blob/master/bootstrap-plugins/raspbian) - *download raspbian image*
 
-## Variables
+## Config vars
 | Name | Description | Default Value |
 |------|-------------|---------------|
 | RPI_DOWNLOAD_RASPBIAN_FLAVOR | flavor of raspbian to use: lite or full | lite

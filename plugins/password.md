@@ -1,7 +1,7 @@
 
 [/bootstrap-plugins/password](/heeplr/rpi-cookstrap/blob/master/bootstrap-plugins/password) - *change password on image*
 
-## Variables
+## Config vars
 | Name | Description | Default Value |
 |------|-------------|---------------|
 | RPI_PASSWORD_USER | the user to change the password from | pi

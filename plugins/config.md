@@ -1,7 +1,7 @@
 
 [/bootstrap-plugins/config](/heeplr/rpi-cookstrap/blob/master/bootstrap-plugins/config) - *modify /boot/config.txt*
 
-## Variables
+## Config vars
 | Name | Description | Default Value |
 |------|-------------|---------------|
 | RPI_CONFIG_ADD | "key=value" pairs to append to config.txt | 

@@ -1,7 +1,7 @@
 
 [/bootstrap-plugins/ssh](/heeplr/rpi-cookstrap/blob/master/bootstrap-plugins/ssh) - *configure ssh*
 
-## Variables
+## Config vars
 | Name | Description | Default Value |
 |------|-------------|---------------|
 | RPI_SSH_KEY_TYPE | key type to generate | ed25519

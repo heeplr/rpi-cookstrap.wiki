@@ -1,7 +1,7 @@
 
 [/bootstrap-plugins/apt](/heeplr/rpi-cookstrap/blob/master/bootstrap-plugins/apt) - *run apt commands*
 
-## Variables
+## Config vars
 | Name | Description | Default Value |
 |------|-------------|---------------|
 | RPI_APT_CMDS | array of apt commands to execute | 

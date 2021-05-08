@@ -1,7 +1,7 @@
 
 [/bootstrap-plugins/replace](/heeplr/rpi-cookstrap/blob/master/bootstrap-plugins/replace) - *replace string in file (sed pattern)*
 
-## Variables
+## Config vars
 | Name | Description | Default Value |
 |------|-------------|---------------|
 | RPI_REPLACE_FILE | file to search & replace pattern in | 
