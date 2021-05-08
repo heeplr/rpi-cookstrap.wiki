@@ -24,7 +24,24 @@
 ```RPI_BOOTSTRAP_PLUGINS+=("ssh")``` to append the plugin or ```RPI_BOOTSTRAP_PLUGINS=( ...  "ssh" ... )``` to place at some position in the current list.
 
 
-No examples, yet.
+### Example 1
+just generate new ssh key for pi user
+
+```
+RPI_SSH_KEYGEN="true"
+RPI_SSH_KEY_ROUNDS=500
+```
+
+
+### Example 2
+authorize key and trigger regeneration of server keys
+
+```
+RPI_SSH_KEYGEN_SERVER="true"
+RPI_SSH_AUTHORIZE="ssh-rsa AAAA... user@host"
+```
+
+
 
 
 

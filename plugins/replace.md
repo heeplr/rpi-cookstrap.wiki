@@ -1,5 +1,5 @@
 
-### [/bootstrap-plugins/replace](/heeplr/rpi-cookstrap/blob/master/bootstrap-plugins/replace) - *replace string in file (sed pattern)*
+### [/bootstrap-plugins/replace](/heeplr/rpi-cookstrap/blob/master/bootstrap-plugins/replace) - *replace string in file (sed pattern "s/.../g")*
 
 ## Config vars
 | Name | Description | Default Value |
