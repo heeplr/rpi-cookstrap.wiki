@@ -1,6 +1,8 @@
 # [ssh](/heeplr/rpi-cookstrap/blob/master/bootstrap-plugins/ssh)
 configure ssh
 
+
+
 ## Variables
 | Name | Description | Default Value |
 |------|-------------|---------------|
@@ -10,13 +12,21 @@ configure ssh
 | RPI_SSH_KEYGEN_SERVER | (re)generate server keys on the pi | false
 | RPI_SSH_AUTHORIZE | array of public keys to add to authorized_keys for the pi user | 
 
+
+
 ## Distfiles
 * /etc/ssh/sshd_config
 * /home/pi/.ssh/authorized_keys
 * /home/pi/.ssh/config
 * /home/pi/.ssh/known_hosts
 
+
+
 ## Examples
 ```RPI_BOOTSTRAP_PLUGINS+=("ssh")``` to append the plugin or ```RPI_BOOTSTRAP_PLUGINS=( ...  "ssh" ... )``` to place at some position in the current list.
+
+
+No examples, yet.
+
 
 

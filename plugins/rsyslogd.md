@@ -1,6 +1,8 @@
 # [rsyslogd](/heeplr/rpi-cookstrap/blob/master/bootstrap-plugins/rsyslogd)
 configure remote logging
 
+
+
 ## Variables
 | Name | Description | Default Value |
 |------|-------------|---------------|
@@ -12,11 +14,19 @@ configure remote logging
 | RPI_RSYSLOGD_QUEUE_TYPE | message queue type | linkedList
 | RPI_RSYSLOGD_QUEUE_SIZE | message queue size | 10000
 
+
+
 ## Distfiles
 * /etc/rsyslog.conf
 * /etc/rsyslog.d/*
 
+
+
 ## Examples
 ```RPI_BOOTSTRAP_PLUGINS+=("rsyslogd")``` to append the plugin or ```RPI_BOOTSTRAP_PLUGINS=( ...  "rsyslogd" ... )``` to place at some position in the current list.
+
+
+No examples, yet.
+
 
 
