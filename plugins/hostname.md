@@ -1,4 +1,6 @@
 [/bootstrap-plugins/hostname](/heeplr/rpi-cookstrap/blob/master/bootstrap-plugins/hostname)
+
+
 configure hostname
 
 

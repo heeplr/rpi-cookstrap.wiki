@@ -1,4 +1,6 @@
 [/bootstrap-plugins/wifi](/heeplr/rpi-cookstrap/blob/master/bootstrap-plugins/wifi)
+
+
 configure wifi
 
 

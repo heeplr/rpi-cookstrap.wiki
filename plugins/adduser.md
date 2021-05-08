@@ -1,4 +1,6 @@
 [/bootstrap-plugins/adduser](/heeplr/rpi-cookstrap/blob/master/bootstrap-plugins/adduser)
+
+
 add pi user to group
 
 

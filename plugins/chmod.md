@@ -1,4 +1,6 @@
 [/bootstrap-plugins/chmod](/heeplr/rpi-cookstrap/blob/master/bootstrap-plugins/chmod)
+
+
 chmod a file on the image
 
 

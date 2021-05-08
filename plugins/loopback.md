@@ -1,4 +1,6 @@
 [/bootstrap-plugins/loopback](/heeplr/rpi-cookstrap/blob/master/bootstrap-plugins/loopback)
+
+
 setup loopback device & mount image
 
 

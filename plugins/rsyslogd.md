@@ -1,4 +1,6 @@
 [/bootstrap-plugins/rsyslogd](/heeplr/rpi-cookstrap/blob/master/bootstrap-plugins/rsyslogd)
+
+
 configure remote logging
 
 
