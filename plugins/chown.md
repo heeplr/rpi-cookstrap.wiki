@@ -1,5 +1,5 @@
 
-[/bootstrap-plugins/chown](/heeplr/rpi-cookstrap/blob/master/bootstrap-plugins/chown) - *chown for pi user*
+### [/bootstrap-plugins/chown](/heeplr/rpi-cookstrap/blob/master/bootstrap-plugins/chown) - *chown for pi user*
 
 ## Config vars
 | Name | Description | Default Value |

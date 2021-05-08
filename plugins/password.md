@@ -1,5 +1,5 @@
 
-[/bootstrap-plugins/password](/heeplr/rpi-cookstrap/blob/master/bootstrap-plugins/password) - *change password on image*
+### [/bootstrap-plugins/password](/heeplr/rpi-cookstrap/blob/master/bootstrap-plugins/password) - *change password on image*
 
 ## Config vars
 | Name | Description | Default Value |

@@ -1,5 +1,5 @@
 
-[/bootstrap-plugins/append](/heeplr/rpi-cookstrap/blob/master/bootstrap-plugins/append) - *append string, file, stdin to file & avoid doubles*
+### [/bootstrap-plugins/append](/heeplr/rpi-cookstrap/blob/master/bootstrap-plugins/append) - *append string, file, stdin to file & avoid doubles*
 
 ## Config vars
 | Name | Description | Default Value |

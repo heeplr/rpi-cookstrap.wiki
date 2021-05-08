@@ -1,5 +1,5 @@
 
-[/bootstrap-plugins/raspiconfig](/heeplr/rpi-cookstrap/blob/master/bootstrap-plugins/raspiconfig) - *run raspi-config noninteractively*
+### [/bootstrap-plugins/raspiconfig](/heeplr/rpi-cookstrap/blob/master/bootstrap-plugins/raspiconfig) - *run raspi-config noninteractively*
 
 ## Config vars
 | Name | Description | Default Value |

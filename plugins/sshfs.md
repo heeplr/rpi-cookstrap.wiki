@@ -1,5 +1,5 @@
 
-[/bootstrap-plugins/sshfs](/heeplr/rpi-cookstrap/blob/master/bootstrap-plugins/sshfs) - *mount local filesystem on raspberry pi via ssh + fuse*
+### [/bootstrap-plugins/sshfs](/heeplr/rpi-cookstrap/blob/master/bootstrap-plugins/sshfs) - *mount local filesystem on raspberry pi via ssh + fuse*
 
 ## Config vars
 | Name | Description | Default Value |

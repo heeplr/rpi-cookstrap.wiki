@@ -1,5 +1,5 @@
 
-[/bootstrap-plugins/dist](/heeplr/rpi-cookstrap/blob/master/bootstrap-plugins/dist) - *transfer files from dist directory to disk image*
+### [/bootstrap-plugins/dist](/heeplr/rpi-cookstrap/blob/master/bootstrap-plugins/dist) - *transfer files from dist directory to disk image*
 
 ## Config vars
 | Name | Description | Default Value |

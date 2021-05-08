@@ -1,5 +1,5 @@
 
-[/bootstrap-plugins/loopback](/heeplr/rpi-cookstrap/blob/master/bootstrap-plugins/loopback) - *setup loopback device & mount image*
+### [/bootstrap-plugins/loopback](/heeplr/rpi-cookstrap/blob/master/bootstrap-plugins/loopback) - *setup loopback device & mount image*
 
 ## Config vars
 | Name | Description | Default Value |

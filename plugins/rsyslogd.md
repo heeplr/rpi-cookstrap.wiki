@@ -1,5 +1,5 @@
 
-[/bootstrap-plugins/rsyslogd](/heeplr/rpi-cookstrap/blob/master/bootstrap-plugins/rsyslogd) - *configure remote logging*
+### [/bootstrap-plugins/rsyslogd](/heeplr/rpi-cookstrap/blob/master/bootstrap-plugins/rsyslogd) - *configure remote logging*
 
 ## Config vars
 | Name | Description | Default Value |

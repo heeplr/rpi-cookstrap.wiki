@@ -1,5 +1,5 @@
 
-[/bootstrap-plugins/download](/heeplr/rpi-cookstrap/blob/master/bootstrap-plugins/download) - *download url*
+### [/bootstrap-plugins/download](/heeplr/rpi-cookstrap/blob/master/bootstrap-plugins/download) - *download url*
 
 ## Config vars
 | Name | Description | Default Value |

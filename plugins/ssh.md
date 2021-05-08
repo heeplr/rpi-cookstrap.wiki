@@ -1,5 +1,5 @@
 
-[/bootstrap-plugins/ssh](/heeplr/rpi-cookstrap/blob/master/bootstrap-plugins/ssh) - *configure ssh*
+### [/bootstrap-plugins/ssh](/heeplr/rpi-cookstrap/blob/master/bootstrap-plugins/ssh) - *configure ssh*
 
 ## Config vars
 | Name | Description | Default Value |

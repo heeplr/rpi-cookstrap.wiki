@@ -1,5 +1,5 @@
 
-[/bootstrap-plugins/wifi](/heeplr/rpi-cookstrap/blob/master/bootstrap-plugins/wifi) - *configure wifi*
+### [/bootstrap-plugins/wifi](/heeplr/rpi-cookstrap/blob/master/bootstrap-plugins/wifi) - *configure wifi*
 
 ## Config vars
 | Name | Description | Default Value |

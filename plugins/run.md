@@ -1,5 +1,5 @@
 
-[/bootstrap-plugins/run](/heeplr/rpi-cookstrap/blob/master/bootstrap-plugins/run) - *run commands on image after boot/login*
+### [/bootstrap-plugins/run](/heeplr/rpi-cookstrap/blob/master/bootstrap-plugins/run) - *run commands on image after boot/login*
 
 ## Config vars
 | Name | Description | Default Value |

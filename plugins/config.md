@@ -1,5 +1,5 @@
 
-[/bootstrap-plugins/config](/heeplr/rpi-cookstrap/blob/master/bootstrap-plugins/config) - *modify /boot/config.txt*
+### [/bootstrap-plugins/config](/heeplr/rpi-cookstrap/blob/master/bootstrap-plugins/config) - *modify /boot/config.txt*
 
 ## Config vars
 | Name | Description | Default Value |
