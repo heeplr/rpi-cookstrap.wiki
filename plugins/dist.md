@@ -19,7 +19,13 @@ none
 ```RPI_BOOTSTRAP_PLUGINS+=("dist")``` to append the plugin or ```RPI_BOOTSTRAP_PLUGINS=( ...  "dist" ... )``` to place at some position in the current list.
 
 
-No examples, yet.
+### copy "etc/timezone" from ./bootstrap-dist or ~/.bootstrap-dist to image
+
+```
+RPI_DIST_COPY="/etc/timezone"
+```
+
+
 
 
 

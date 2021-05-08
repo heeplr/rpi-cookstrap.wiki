@@ -18,7 +18,20 @@
 ```RPI_BOOTSTRAP_PLUGINS+=("config")``` to append the plugin or ```RPI_BOOTSTRAP_PLUGINS=( ...  "config" ... )``` to place at some position in the current list.
 
 
-No examples, yet.
+### turn off audio
+
+```
+RPI_CONFIG_ADD="dtparam=audio=off"
+```
+
+
+### turn off i2c and spi
+
+```
+RPI_CONFIG_ADD=( "dtparam=i2c_arm=off" "dtparam=spi=off" )
+```
+
+
 
 
 

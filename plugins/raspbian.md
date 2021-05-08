@@ -25,6 +25,13 @@ RPI_RASPBIAN_FLAVOR="full"
 ```
 
 
+### use local file instead of download
+
+```
+RPI_RASPBIAN_URL="/path/to/downloaded.zip"
+```
+
+
 
 
 
