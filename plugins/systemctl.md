@@ -17,8 +17,7 @@ none
 ```RPI_BOOTSTRAP_PLUGINS+=("systemctl")``` to append the plugin or ```RPI_BOOTSTRAP_PLUGINS=( ...  "systemctl" ... )``` to place at some position in the current list.
 
 
-### Example 1
-disable avahi-daemon
+### disable avahi-daemon
 
 ```
 RPI_SYSTEMCTL_CMDS=( "disable avahi-daemon avahi-daemon.socket" )

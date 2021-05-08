@@ -20,8 +20,7 @@
 ```RPI_BOOTSTRAP_PLUGINS+=("wifi")``` to append the plugin or ```RPI_BOOTSTRAP_PLUGINS=( ...  "wifi" ... )``` to place at some position in the current list.
 
 
-### Example 1
-configure wifi
+### configure wifi
 
 ```
 RPI_WIFI_SSID="name-of-the-network"

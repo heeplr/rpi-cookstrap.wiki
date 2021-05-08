@@ -18,8 +18,7 @@ none
 ```RPI_BOOTSTRAP_PLUGINS+=("remove")``` to append the plugin or ```RPI_BOOTSTRAP_PLUGINS=( ...  "remove" ... )``` to place at some position in the current list.
 
 
-### Example 1
-delete lines containing "exit 0" from /etc/rc.local
+### delete lines containing "exit 0" from /etc/rc.local
 
 ```
 RPI_REMOVE_FILE="${RPI_ROOT}/etc/rc.local"
@@ -27,8 +26,7 @@ RPI_REMOVE_PATTERN="exit 0"
 ```
 
 
-### Example 2
-remove user "foo" from /etc/passwd and /etc/shadow
+### remove user "foo" from /etc/passwd and /etc/shadow
 
 ```
 RPI_REMOVE_FILE=( "${RPI_ROOT}/etc/passwd" "${RPI_ROOT}/etc/shadow" )

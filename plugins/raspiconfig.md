@@ -17,8 +17,7 @@ none
 ```RPI_BOOTSTRAP_PLUGINS+=("raspiconfig")``` to append the plugin or ```RPI_BOOTSTRAP_PLUGINS=( ...  "raspiconfig" ... )``` to place at some position in the current list.
 
 
-### Example 1
-localization -> locale & timezone settings
+### localization -> locale & timezone settings
 
 ```
 RPI_RASPICONFIG_NONINT=(
@@ -28,8 +27,7 @@ RPI_RASPICONFIG_NONINT=(
 ```
 
 
-### Example 2
-interface options -> disable serial, onewire, i2c, spi and camera
+### interface options -> disable serial, onewire, i2c, spi and camera
 
 ```
 RPI_RASPICONFIG_NONINT=(

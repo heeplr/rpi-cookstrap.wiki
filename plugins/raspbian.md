@@ -18,8 +18,7 @@ none
 ```RPI_BOOTSTRAP_PLUGINS+=("raspbian")``` to append the plugin or ```RPI_BOOTSTRAP_PLUGINS=( ...  "raspbian" ... )``` to place at some position in the current list.
 
 
-### Example 1
-download raspbian full
+### download raspbian full
 
 ```
 RPI_RASPBIAN_FLAVOR="full"
