@@ -1,8 +1,3 @@
-# RPi CookStrap - [![CI](https://github.com/heeplr/rpi-cookstrap/actions/workflows/main.yml/badge.svg)](https://github.com/heeplr/rpi-cookstrap/actions/workflows/blank.yml)
-
-A lightweight raspberry pi bakery shell script framework to customize, bootstrap & provision OS disk images with ease.
-
-<div style="font-size:larger;">&#160;</div>
 
 # Config
 Configuration (i.e. the "receipe" to cook the image) is done by defining
@@ -31,21 +26,6 @@ It would just download the default latest raspbian-lite and extract the image.
 |**RPI_USER_CONFIG**       | user specific config. Additional to the project's *bootstrap.cfg*  | *~/.bootstrap.cfg*|
 |**RPI_ROOT**              | mountpoint for root partition                                      | *./.bootstrap-work/root*
 |**RPI_BOOT**              | mountpoint for boot partition                                      | *./.bootstrap-work/boot*
-
-
-<div style="font-size:larger;">&#160;</div>
-
-
-# Creating your own project
-
-To use bootstrap.sh for building your own projects:
-
-* copy *"bootstrap.sh"* to your project directory
-* create a *["bootstrap-dist"](#dist-dir)* directory with
-all the files you want to copy/append to your raspi.
-* copy the [plugins](#plugins) you need to the *"bootstrap-plugins"*
-  directory
-* create a *[bootstrap.cfg](#config)*
 
 
 <div style="font-size:larger;">&#160;</div>
@@ -97,5 +77,20 @@ would be detected by the wifi plugin and end up in "/etc/wpa_supplicant/"
 on the image.
 
 For an overview of all plugins, run ```./bootstrap.sh -p``` or visit the [wiki](../wiki/plugins).
+
+<div style="font-size:larger;">&#160;</div>
+
+
+# Creating your own project
+
+To use bootstrap.sh for building your own projects:
+
+* copy *"bootstrap.sh"* to your project directory
+* create a *["bootstrap-dist"](#dist-dir)* directory with
+all the files you want to copy/append to your raspi.
+* copy the [plugins](#plugins) you need to the *"bootstrap-plugins"*
+  directory
+* create a *[bootstrap.cfg](#config)*
+
 
 <div style="font-size:larger;">&#160;</div>
