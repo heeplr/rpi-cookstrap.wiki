@@ -42,10 +42,10 @@ They all provide a set of functions prefixed by rpi_ and their name (bold ones a
 |--------------------|-------------------------------------------------------------------------------------------|
 |**rpi_*_prerun()**       | runs before anything is done (before download etc.) Will halt execution when failing.
 |**rpi_*_run()**          | execute main plugin task. Will also halt execution when failing.
-|*rpi_*_postrun()*        | runs after all plugins are done (cleaning up etc.)
-|*rpi_*_description()*    | print a general short description of the plugin
-|*rpi_*_help_vars()*      | will call "help_for_vars" function passing an array of "name\|helptext\|default_value" strings to describe each variable specific to this plugin.
-|*rpi_*_help_distfiles()* | call "help_for_distfiles" passing an array of "name\|helptext" strings to describe each file used by this plugin.
+|rpi_*_postrun()        | runs after all plugins are done (cleaning up etc.)
+|rpi_*_description()    | print a general short description of the plugin
+|rpi_*_help_vars()      | will call "help_for_vars" function passing an array of "name\|helptext\|default_value" strings to describe each variable specific to this plugin.
+|rpi_*_help_distfiles() | call "help_for_distfiles" passing an array of "name\|helptext" strings to describe each file used by this plugin.
 
 Plugins are run sequentially. Execution order matters, so plugins that provide
 a disk image always need to run first.
