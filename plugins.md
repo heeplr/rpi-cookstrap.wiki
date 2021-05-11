@@ -2,6 +2,7 @@ List of plugins:
 * [adduser](adduser) - add pi user to group
 * [append](append) - append string, file, stdin to file & avoid doubles
 * [apt](apt) - run apt commands
+* [ask](ask) - ask user interactively for input and store it in a variable
 * [chmod](chmod) - chmod a file on the image
 * [chown](chown) - chown for pi user
 * [config](config) - modify /boot/config.txt
