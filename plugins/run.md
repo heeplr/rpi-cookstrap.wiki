@@ -18,7 +18,18 @@ none
 ```RPI_BOOTSTRAP_PLUGINS+=("run")``` to append the plugin or ```RPI_BOOTSTRAP_PLUGINS=( ...  "run" ... )``` to place at some position in the current list.
 
 
-No examples, yet.
+### run a command once (via rc.local on boot if RPI_RUN_ON_BOOT=="true", via .bashrc on first login otherwise)
+
+```
+RPI_RUN_ONCE=(
+'echo "*********************************************************"'
+'echo "Welcome to this install."'
+'echo "It is $(date) and we are about to bake this pi."'
+'echo "Please standby..."'
+)
+```
+
+
 
 
 

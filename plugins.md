@@ -9,6 +9,7 @@ List of plugins:
 * [download](download) - download url
 * [hostname](hostname) - configure hostname
 * [loopback](loopback) - setup loopback device & mount image
+* [outcomment](outcomment) - place a commenting character in front of a string in a file
 * [password](password) - change password on image
 * [powersave](powersave) - configure image for optimized power usage
 * [raspbian](raspbian) - download raspbian image

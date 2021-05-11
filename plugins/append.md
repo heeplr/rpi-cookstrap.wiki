@@ -7,7 +7,6 @@
 | RPI_APPEND_FILE | the file to append to | 
 | RPI_APPEND_STRING | string to append | 
 | RPI_APPEND_APPENDIX | file which contents should be appended | 
-| RPI_APPEND_STDIN | append from stdin if true | false
 
 
 

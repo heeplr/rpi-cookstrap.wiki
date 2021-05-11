@@ -17,7 +17,13 @@ none
 ```RPI_BOOTSTRAP_PLUGINS+=("adduser")``` to append the plugin or ```RPI_BOOTSTRAP_PLUGINS=( ...  "adduser" ... )``` to place at some position in the current list.
 
 
-No examples, yet.
+### add user to "disk" and "staff" group
+
+```
+RPI_ADDUSER_GROUP=( "disk" "staff" )
+```
+
+
 
 
 
