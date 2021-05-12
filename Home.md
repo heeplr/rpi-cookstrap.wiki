@@ -85,12 +85,20 @@ For an overview of all plugins, run ```./bootstrap.sh -p``` or visit the [wiki](
 
 To use bootstrap.sh for building your own projects:
 
-* copy *"bootstrap.sh"* to your project directory
+* copy *"bootstrap.sh"* and the *"bootstrap-plugins"* you need to your project directory. 
+  If you use git, you can run:
+  ```
+git submodule init
+git submodule add https://github.com/heeplr/rpi-cookstrap bootstrap
+ln -s bootstrap/bootstrap.sh .
+ln -s bootstrap/bootstrap-plugins .
+git add bootstrap.sh bootrstrap-plugins
+git commit -m 'installed rpi-cookstrap'
+  ```
 * create a *["bootstrap-dist"](#dist-dir)* directory with
 all the files you want to copy/append to your raspi.
-* copy the [plugins](#plugins) you need to the *"bootstrap-plugins"*
-  directory
 * create a *[bootstrap.cfg](#config)*
+
 
 
 <div style="font-size:larger;">&#160;</div>
