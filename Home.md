@@ -44,7 +44,7 @@ They all provide a set of functions prefixed by rpi_ and their name (bold ones a
 |**rpi_*_run()**          | execute main plugin task. Will also halt execution when failing.
 |rpi_*_postrun()        | runs after all plugins are done (cleaning up etc.)
 |rpi_*_description()    | print a general short description of the plugin
-|rpi_*_help_params()    | will call "help_param" function passing "name" "helptext" and "default_value" strings to describe each parameter specific to this plugin.
+|rpi_*_help_vars()      | will call "help_for_vars" function passing an array of "name\|helptext\|default_value" strings to describe each variable specific to this plugin.
 |rpi_*_help_distfiles() | call "help_for_distfiles" passing an array of "name\|helptext" strings to describe each file used by this plugin.
 
 Plugins are run sequentially. Execution order matters, so plugins that provide
@@ -57,10 +57,10 @@ All plugins can read/write all variables and share one context.
 Thus plugins can use other plugins to maximize code reuse.
 
 
-## plugin config parameters
-All plugins should consume/return variables starting with **RPI_** followed
-by the capitalized plugin name. So a plugin named *"foo"* would use
-RPI_FOO_* and thus could use a variable like ```RPI_FOO_SOME_VAR=123```.
+## plugin config variables
+All plugins should read/write variables starting with RPI_ followed by the
+capitalized plugin name. So a plugin named "foo" would use RPI_FOO_* and
+thus could use a variable like "RPI_FOO_SOME_VAR=123".
 
 
 ## plugin dist files
@@ -85,20 +85,20 @@ For an overview of all plugins, run ```./bootstrap.sh -p``` or visit the [wiki](
 
 To use bootstrap.sh for building your own projects:
 
-* copy *"bootstrap.sh"* and the *"bootstrap-plugins"* you need to your project directory.
+* copy *"bootstrap.sh"* and the *"bootstrap-plugins"* you need to your project directory. 
   If you use git, you can run:
-  ```
-git submodule init
+```git submodule init
 git submodule add https://github.com/heeplr/rpi-cookstrap bootstrap
 ln -s bootstrap/bootstrap.sh .
 ln -s bootstrap/bootstrap-plugins .
 git add bootstrap.sh bootrstrap-plugins
 git commit -m 'installed rpi-cookstrap'
-  ```
+```
+
 * create a *["bootstrap-dist"](#dist-dir)* directory with
 all the files you want to copy/append to your raspi.
 * create a *[bootstrap.cfg](#config)*
-
+* run ```./bootstrap.sh``` to build your image
 
 
 <div style="font-size:larger;">&#160;</div>
