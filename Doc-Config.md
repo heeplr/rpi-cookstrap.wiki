@@ -1,4 +1,3 @@
-# Config
 Configuration (i.e. the "receipe" to cook the image) is done by defining
 bash key/value pairs in *"bootstrap.cfg"* (must be in same directory as the
 *"bootstrap.sh"* script)
