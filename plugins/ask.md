@@ -1,7 +1,7 @@
 
 ### [/bootstrap-plugins/ask](/heeplr/rpi-cookstrap/blob/master/bootstrap-plugins/ask) - *ask user interactively for input and store it in a variable*
 
-## Config vars
+## Config parameters
 | Name | Description | Default Value |
 |------|-------------|---------------|
 | RPI_ASK_METHOD | method used to ask the user (read) | read

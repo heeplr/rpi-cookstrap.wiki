@@ -1,7 +1,7 @@
 
 ### [/bootstrap-plugins/chown](/heeplr/rpi-cookstrap/blob/master/bootstrap-plugins/chown) - *chown for pi user*
 
-## Config vars
+## Config parameters
 | Name | Description | Default Value |
 |------|-------------|---------------|
 | RPI_CHOWN_USER | user (if not pi) | 1000:1000

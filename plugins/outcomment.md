@@ -1,7 +1,7 @@
 
 ### [/bootstrap-plugins/outcomment](/heeplr/rpi-cookstrap/blob/master/bootstrap-plugins/outcomment) - *place a commenting character in front of a string in a file*
 
-## Config vars
+## Config parameters
 | Name | Description | Default Value |
 |------|-------------|---------------|
 | RPI_OUTCOMMENT_FILE | the target file | 

@@ -1,7 +1,7 @@
 
 ### [/bootstrap-plugins/loopback](/heeplr/rpi-cookstrap/blob/master/bootstrap-plugins/loopback) - *setup loopback device & mount image*
 
-## Config vars
+## Config parameters
 | Name | Description | Default Value |
 |------|-------------|---------------|
 | RPI_BOOT | mountpoint for BOOT partition | .bootstrap-work/boot

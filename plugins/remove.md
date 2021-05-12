@@ -1,7 +1,7 @@
 
 ### [/bootstrap-plugins/remove](/heeplr/rpi-cookstrap/blob/master/bootstrap-plugins/remove) - *remove sed pattern "/.../d" from file where it matches*
 
-## Config vars
+## Config parameters
 | Name | Description | Default Value |
 |------|-------------|---------------|
 | RPI_REMOVE_FILE | file to remove pattern from | 

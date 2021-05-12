@@ -1,7 +1,7 @@
 
 ### [/bootstrap-plugins/wifi](/heeplr/rpi-cookstrap/blob/master/bootstrap-plugins/wifi) - *configure wifi*
 
-## Config vars
+## Config parameters
 | Name | Description | Default Value |
 |------|-------------|---------------|
 | RPI_WIFI_SSID | SSID of network | 

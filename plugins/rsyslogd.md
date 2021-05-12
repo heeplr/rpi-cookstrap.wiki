@@ -1,7 +1,7 @@
 
 ### [/bootstrap-plugins/rsyslogd](/heeplr/rpi-cookstrap/blob/master/bootstrap-plugins/rsyslogd) - *configure remote logging*
 
-## Config vars
+## Config parameters
 | Name | Description | Default Value |
 |------|-------------|---------------|
 | RPI_RSYSLOGD_TARGET | target syslog server | 127.0.0.1

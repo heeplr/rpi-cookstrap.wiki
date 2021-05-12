@@ -1,7 +1,7 @@
 
 ### [/bootstrap-plugins/systemctl](/heeplr/rpi-cookstrap/blob/master/bootstrap-plugins/systemctl) - *run systemctl commands once*
 
-## Config vars
+## Config parameters
 | Name | Description | Default Value |
 |------|-------------|---------------|
 | RPI_SYSTEMCTL_CMDS | array of systemctl commands | 

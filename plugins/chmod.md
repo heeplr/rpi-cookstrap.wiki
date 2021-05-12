@@ -1,7 +1,7 @@
 
 ### [/bootstrap-plugins/chmod](/heeplr/rpi-cookstrap/blob/master/bootstrap-plugins/chmod) - *chmod a file on the image*
 
-## Config vars
+## Config parameters
 | Name | Description | Default Value |
 |------|-------------|---------------|
 | RPI_CHMOD_PERM | permissions | 

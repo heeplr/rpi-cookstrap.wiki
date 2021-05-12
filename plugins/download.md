@@ -1,7 +1,7 @@
 
 ### [/bootstrap-plugins/download](/heeplr/rpi-cookstrap/blob/master/bootstrap-plugins/download) - *download url*
 
-## Config vars
+## Config parameters
 | Name | Description | Default Value |
 |------|-------------|---------------|
 | RPI_DOWNLOAD_URL | url or path to file | 

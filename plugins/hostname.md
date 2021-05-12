@@ -1,7 +1,7 @@
 
 ### [/bootstrap-plugins/hostname](/heeplr/rpi-cookstrap/blob/master/bootstrap-plugins/hostname) - *configure hostname*
 
-## Config vars
+## Config parameters
 | Name | Description | Default Value |
 |------|-------------|---------------|
 | RPI_HOSTNAME | hostname to set | unnamed
