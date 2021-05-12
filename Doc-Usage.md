@@ -1,5 +1,3 @@
-# Creating your own project
-
 To use bootstrap.sh for building your own projects:
 
 * copy *"bootstrap.sh"* and the *"bootstrap-plugins"* you need to your project directory. 
