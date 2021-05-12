@@ -5,6 +5,7 @@
 | Name | Description | Default Value |
 |------|-------------|---------------|
 | RPI_RUN_ONCE | command to run once (on setup) | 
+| RPI_RUN | command to run on every boot/login | 
 | RPI_RUN_ON_BOOT | if true, run command on boot from rc.local otherwise run on login from .bashrc | false
 
 
