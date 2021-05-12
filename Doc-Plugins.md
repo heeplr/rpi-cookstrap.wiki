@@ -41,5 +41,5 @@ e.g. the file "./bootstrap_dist/etc/wpa_supplicant/wpa_supplicant.conf"
 would be detected by the wifi plugin and end up in "/etc/wpa_supplicant/"
 on the image.
 
-For an overview of all plugins, run ```./bootstrap.sh -p``` or visit the [[plugin overview list|Plugins]].
+For an overview of all plugins, run ```./bootstrap.sh -p``` or visit the **[[plugin overview list|Plugins]]**.
 
