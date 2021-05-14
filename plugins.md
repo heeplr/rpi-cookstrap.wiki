@@ -18,7 +18,7 @@ List of plugins:
 * [remove](remove) - remove sed pattern "/.../d" from file where it matches
 * [replace](replace) - replace string in file (sed pattern "s/.../g")
 * [rsyslogd](rsyslogd) - configure remote logging
-* [run](run) - run commands on image after boot/login
+* [run](run) - run commands on image after boot, login or manually
 * [ssh](ssh) - configure ssh
 * [sshfs](sshfs) - mount local filesystem on raspberry pi via ssh + fuse
 * [systemctl](systemctl) - run systemctl commands once
