@@ -20,6 +20,8 @@ none
 
 
 No examples, yet.
+## Tests
+* [append](/heeplr/rpi-cookstrap/blob/master/test/append.bats)
 
 
 

@@ -32,6 +32,8 @@ RPI_CONFIG_ADD=( "dtparam=i2c_arm=off" "dtparam=spi=off" )
 ```
 
 
+## Tests
+n/a
 
 
 

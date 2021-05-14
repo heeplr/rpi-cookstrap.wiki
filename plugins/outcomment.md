@@ -6,7 +6,7 @@
 |------|-------------|---------------|
 | RPI_OUTCOMMENT_FILE | the target file | 
 | RPI_OUTCOMMENT_CHAR | the comment character | #
-| RPI_OUTCOMMENT_STRING | the string to comment out | #
+| RPI_OUTCOMMENT_STRING | the string to comment out | 
 
 
 
@@ -27,6 +27,8 @@ RPI_OUTCOMMENT_STRING="dtparam=spi=off"
 ```
 
 
+## Tests
+n/a
 
 
 

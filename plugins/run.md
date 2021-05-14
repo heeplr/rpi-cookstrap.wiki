@@ -31,6 +31,8 @@ RPI_RUN_ONCE=(
 ```
 
 
+## Tests
+* [run](/heeplr/rpi-cookstrap/blob/master/test/run.bats)
 
 
 

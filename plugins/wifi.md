@@ -28,6 +28,8 @@ RPI_WIFI_PSK="very_secret_password"
 ```
 
 
+## Tests
+n/a
 
 
 
