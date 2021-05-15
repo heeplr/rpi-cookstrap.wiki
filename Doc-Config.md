@@ -1,5 +1,5 @@
 Configuration (i.e. the "receipe" to cook the image) is done by defining
-bash key/value pairs in *"bootstrap.cfg"* (must be in same directory as the
+bash key/value pairs in *"./bootstrap.cfg"* (must be in same directory as the
 *"bootstrap.sh"* script)
 
 a minimal working example *"bootstrap.cfg"* file would look like this:
@@ -24,3 +24,11 @@ It would just download the default latest raspbian-lite and extract the image.
 |**RPI_USER_CONFIG**       | user specific config. Additional to the project's *bootstrap.cfg*  | *~/.bootstrap.cfg*|
 |**RPI_ROOT**              | mountpoint for root partition                                      | *./.bootstrap-work/root*
 |**RPI_BOOT**              | mountpoint for boot partition                                      | *./.bootstrap-work/boot*
+
+
+## ~/.bootstrap.cfg
+
+To customize default behaviour, *.bootstrap.cfg* will be included from the *$HOME* directory.
+It will override settings from after the project specific *bootstrap.cfg*.
+
+Also, *~/.bootstrap-plugins* can contain user specific plugins and *~/.bootstrap-dist* user distfiles.
