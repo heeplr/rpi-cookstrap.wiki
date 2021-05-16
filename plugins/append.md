@@ -19,7 +19,7 @@ none
 ```RPI_BOOTSTRAP_PLUGINS+=("append")``` to append the plugin or ```RPI_BOOTSTRAP_PLUGINS=( ...  "append" ... )``` to place at some position in the current list.
 
 
-No examples, yet.
+TODO
 ## Tests
 * [append](/heeplr/rpi-cookstrap/blob/master/test/append.bats)
 

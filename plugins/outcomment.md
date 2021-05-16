@@ -28,7 +28,7 @@ RPI_OUTCOMMENT_STRING="dtparam=spi=off"
 
 
 ## Tests
-n/a
+TODO
 
 
 

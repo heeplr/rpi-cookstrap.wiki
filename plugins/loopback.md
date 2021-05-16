@@ -20,9 +20,9 @@ none
 ```RPI_BOOTSTRAP_PLUGINS+=("loopback")``` to append the plugin or ```RPI_BOOTSTRAP_PLUGINS=( ...  "loopback" ... )``` to place at some position in the current list.
 
 
-No examples, yet.
+TODO
 ## Tests
-n/a
+TODO
 
 
 

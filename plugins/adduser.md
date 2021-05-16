@@ -25,7 +25,7 @@ RPI_ADDUSER_GROUP=( "disk" "staff" )
 
 
 ## Tests
-n/a
+TODO
 
 
 

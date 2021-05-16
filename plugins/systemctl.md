@@ -25,7 +25,7 @@ RPI_SYSTEMCTL_CMDS=( "disable avahi-daemon avahi-daemon.socket" )
 
 
 ## Tests
-n/a
+TODO
 
 
 

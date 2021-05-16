@@ -35,7 +35,7 @@ RPI_REMOVE_PATTERN="^foo.*"
 
 
 ## Tests
-n/a
+TODO
 
 
 

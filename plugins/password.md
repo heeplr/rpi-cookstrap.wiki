@@ -19,9 +19,9 @@ none
 ```RPI_BOOTSTRAP_PLUGINS+=("password")``` to append the plugin or ```RPI_BOOTSTRAP_PLUGINS=( ...  "password" ... )``` to place at some position in the current list.
 
 
-No examples, yet.
+TODO
 ## Tests
-n/a
+* [password](/heeplr/rpi-cookstrap/blob/master/test/password.bats)
 
 
 

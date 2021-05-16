@@ -41,7 +41,7 @@ RPI_SSH_AUTHORIZE="ssh-rsa AAAA... user@host"
 
 
 ## Tests
-n/a
+TODO
 
 
 

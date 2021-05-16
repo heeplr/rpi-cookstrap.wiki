@@ -33,7 +33,7 @@ RPI_HOSTNAME="$(shuf --head-count=1 /usr/share/dict/cracklib-small)"
 
 
 ## Tests
-n/a
+TODO
 
 
 

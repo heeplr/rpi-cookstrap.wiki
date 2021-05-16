@@ -33,7 +33,7 @@ RPI_RASPBIAN_URL="/path/to/downloaded.zip"
 
 
 ## Tests
-n/a
+TODO
 
 
 

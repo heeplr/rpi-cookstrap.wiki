@@ -26,7 +26,7 @@ RPI_APT_CMDS=( "update" "full-upgrade" "autoremove" )
 
 
 ## Tests
-n/a
+TODO
 
 
 
