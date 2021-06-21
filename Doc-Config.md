@@ -2,7 +2,7 @@ Configuration (i.e. the "receipe" to cook the image) is done by defining
 bash key/value pairs in *"./bootstrap.cfg"* (must be in same directory as the
 *"bootstrap.sh"* script)
 
-a minimal working example *"bootstrap.cfg"* file would look like this:
+a minimal working example *bootstrap.cfg* file would look like this:
 ```
 RPI_PLUGINS=("raspbian")
 ```
