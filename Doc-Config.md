@@ -32,3 +32,6 @@ To customize default behaviour, *.bootstrap.cfg* will be included from the *$HOM
 It will override settings from after the project specific *bootstrap.cfg*.
 
 Also, *~/.bootstrap-plugins* can contain user specific plugins and *~/.bootstrap-dist* user distfiles.
+
+## Plugins
+s. [Plugin section](Doc-Plugins) for plugin specific config options.
