@@ -26,6 +26,13 @@ RPI_DIST_COPY="/etc/timezone"
 ```
 
 
+### copy directories "etc", "home" and "usr" from ./bootstrap-dist or ~/.bootstrap-dist to image
+
+```
+RPI_DIST_COPY=( "/etc", "/home", "/usr" )
+```
+
+
 ## Tests
 TODO
 

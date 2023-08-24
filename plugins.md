@@ -22,4 +22,5 @@ List of plugins:
 * [ssh](ssh) - configure ssh
 * [sshfs](sshfs) - mount local filesystem on raspberry pi via ssh + fuse
 * [systemctl](systemctl) - run systemctl commands once
+* [useradd](useradd) - create new user
 * [wifi](wifi) - configure wifi

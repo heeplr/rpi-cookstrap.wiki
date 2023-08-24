@@ -24,7 +24,20 @@
 ```RPI_BOOTSTRAP_PLUGINS+=("rsyslogd")``` to append the plugin or ```RPI_BOOTSTRAP_PLUGINS=( ...  "rsyslogd" ... )``` to place at some position in the current list.
 
 
-TODO
+### enable pi remote logging to localhost (tunnel) with default settings
+
+```
+RPI_RSYSLOGD_TARGET="127.0.0.1"
+RPI_RSYSLOGD_TYPE="omfwd"
+RPI_RSYSLOGD_PORT="55514"
+RPI_RSYSLOGD_LOCAL="false"
+RPI_RSYSLOGD_PROTOCOL="tcp"
+RPI_RSYSLOGD_RESUME_RETRY_COUNT="100"
+RPI_RSYSLOGD_QUEUE_TYPE="linkedList"
+RPI_RSYSLOGD_QUEUE_SIZE="10000"
+```
+
+
 ## Tests
 TODO
 

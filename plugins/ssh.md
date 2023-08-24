@@ -6,9 +6,9 @@
 |------|-------------|---------------|
 | RPI_SSH_KEY_TYPE | key type to generate | ed25519
 | RPI_SSH_KEY_ROUNDS | KDF rounds for generated key | 100
-| RPI_SSH_KEYGEN | use local ssh-keygen to generate a key for the pi user | false
+| RPI_SSH_KEYGEN | use local ssh-keygen to generate a key for the pi user | true
 | RPI_SSH_KEYGEN_SERVER | (re)generate server keys on the pi | false
-| RPI_SSH_AUTHORIZE | array of public keys to add to authorized_keys for the pi user | 
+| RPI_SSH_AUTHORIZE | array of public keys to add to authorized_keys for the pi user | ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIEC8dqyKUpVabFobXF35EQry/lrMuJIoAcoNuwMCWY/v daniel@taurus
 
 
 
