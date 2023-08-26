@@ -4,7 +4,7 @@
 ## Config parameters
 | Name | Description | Default Value |
 |------|-------------|---------------|
-| RPI_RASPBIAN_FLAVOR | flavor of raspbian to use: lite or full | lite
+| RPI_RASPBIAN_FLAVOR | flavor of raspbian to use: lite or full | raspbian_lite
 | RPI_RASPBIAN_URL | alternative download URL or local path to downloaded zip | https://downloads.raspberrypi.org/raspbian_lite_latest
 
 
@@ -21,7 +21,7 @@ none
 ### download raspbian full
 
 ```
-RPI_RASPBIAN_FLAVOR="full"
+RPI_RASPBIAN_FLAVOR="raspbian_full"
 ```
 
 
@@ -29,6 +29,13 @@ RPI_RASPBIAN_FLAVOR="full"
 
 ```
 RPI_RASPBIAN_URL="/path/to/downloaded.zip"
+```
+
+
+### use lite 64 bit version for raspberry pi 4
+
+```
+RPI_RASPBIAN_FLAVOR="raspios_lite_arm64"
 ```
 
 
