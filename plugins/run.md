@@ -4,9 +4,9 @@
 ## Config parameters
 | Name | Description | Default Value |
 |------|-------------|---------------|
-| RPI_RUN_ONCE | command to run once (on setup) | 
-| RPI_RUN | command to run regularly (on every boot/login/script call) | 
-| RPI_RUN_MODE | decides how to run the command: login (from .bashrc when pi user logs in), boot (rc.local when pi boots), script (external script) | login
+| RPI_RUN | command or path to script to run | 
+| RPI_RUN_PHASE | boot (run on boot), login (run on login), bake (run on host during image generation) | login
+| RPI_RUN_ONCE | only run once if set | 
 
 
 
@@ -22,7 +22,8 @@ none
 ### print a custom message once
 
 ```
-RPI_RUN_ONCE=(
+RPI_RUN_ONCE=true
+RPI_RUN=(
 'echo "*********************************************************"'
 'echo "Welcome to this install."'
 'echo "It is $(date) and we are about to bake this pi."'
