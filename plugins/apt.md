@@ -6,6 +6,7 @@
 |------|-------------|---------------|
 | RPI_APT_CMDS | array of apt commands to execute | 
 | RPI_APT_INTERACTIVE | run in interactive mode | false
+| RPI_APT_ON | login=run on login, boot=run on boot | login
 
 
 

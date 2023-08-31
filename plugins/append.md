@@ -5,8 +5,7 @@
 | Name | Description | Default Value |
 |------|-------------|---------------|
 | RPI_APPEND_FILE | the file to append to | 
-| RPI_APPEND_STRING | string to append | 
-| RPI_APPEND_APPENDIX | file which contents should be appended | 
+| RPI_APPEND_APPENDIX | string or file which contents should be appended | 
 
 
 

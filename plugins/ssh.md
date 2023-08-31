@@ -9,6 +9,7 @@
 | RPI_SSH_KEYGEN | use local ssh-keygen to generate a key for the pi user | false
 | RPI_SSH_KEYGEN_SERVER | (re)generate server keys on the pi | false
 | RPI_SSH_AUTHORIZE | array of public keys to add to authorized_keys for the pi user | 
+| RPI_SSH_ON | setup on first "login" or "boot" | login
 
 
 

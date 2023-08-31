@@ -4,8 +4,8 @@
 ## Config parameters
 | Name | Description | Default Value |
 |------|-------------|---------------|
-| RPI_BOOT | mountpoint for BOOT partition | .bootstrap-work/boot
-| RPI_ROOT | mountpoint for root partition | .bootstrap-work/root
+| RPI_BOOT | mountpoint for BOOT partition | /home/daniel/code/rpi-cookstrap/.bootstrap-work/boot
+| RPI_ROOT | mountpoint for root partition | /home/daniel/code/rpi-cookstrap/.bootstrap-work/root
 | RPI_LOOPBACK_IMAGE | image filename | 
 | RPI_LOOPBACK_DEVICE | will be set to used /dev/loopX device | 
 

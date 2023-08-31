@@ -5,6 +5,7 @@
 | Name | Description | Default Value |
 |------|-------------|---------------|
 | RPI_RASPICONFIG_NONINT | list of /usr/bin/raspi-config functions + parameters to run | 
+| RPI_RASPICONFIG_ON | run on first "login" or "boot" | login
 
 
 

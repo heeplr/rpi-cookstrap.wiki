@@ -5,6 +5,7 @@
 | Name | Description | Default Value |
 |------|-------------|---------------|
 | RPI_SYSTEMCTL_CMDS | array of systemctl commands | 
+| RPI_SYSTEMCTL_ON | run on first "boot" or first "login" | login
 
 
 
