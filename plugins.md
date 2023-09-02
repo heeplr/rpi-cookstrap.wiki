@@ -5,6 +5,7 @@ List of plugins:
 * [ask](ask) - ask for input
 * [chmod](chmod) - chmod a file on the image
 * [chown](chown) - chown for pi user
+* [cmdline](cmdline) - modify cmdline.txt
 * [config](config) - modify /boot/config.txt
 * [dist](dist) - transfer files from dist directory to disk image
 * [download](download) - download url
