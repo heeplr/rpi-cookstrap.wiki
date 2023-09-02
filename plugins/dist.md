@@ -9,7 +9,7 @@
 | RPI_DIST_COPY_ON_BAKE | array of files to copy during bake | 
 | RPI_DISTDIR | path to directory where project stores distfiles | /home/daniel/code/rpi-cookstrap/bootstrap-dist
 | RPI_USER_DISTDIR | path where user specific distfiles are stored | /home/daniel/.bootstrap-dist
-| RPI_IMG_DISTDIR | path relative to image root where distfiles are stored | /var/tmp/bootstrap-dist
+| RPI_IMG_DISTDIR | path relative to image root where distfiles are stored | /var/lib/bootstrap-dist
 
 
 
